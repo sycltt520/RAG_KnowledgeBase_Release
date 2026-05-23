@@ -1,0 +1,23 @@
+# PyInstaller build artifacts
+_internal/
+*.exe
+
+# Database files
+*.db
+
+# Runtime data
+chroma_data/
+
+# User uploads
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
